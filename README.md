@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Muhammad0Jr
-- 👀 I’m interested in ... WEB3
-- 🌱 I’m currently learning ... Engineering
+- 👀 I’m interested in learning and building 
+- 🌱 I’m currently learning web languages 
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
